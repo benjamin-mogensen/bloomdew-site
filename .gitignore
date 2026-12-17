@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Nothing here is generated: the pages are hand-written and the assets are
+# exported captures. No build output, no dependencies.
