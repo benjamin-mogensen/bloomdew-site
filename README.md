@@ -51,7 +51,7 @@ and customer support only.
 - The game is **iPhone only, portrait, iOS 17+** — no iPad, Mac or landscape
   wording.
 - 1.0 product facts: 250 levels across 5 gardens (Daisy Meadow, Lavender Ridge,
-  Lotus Pond, Sunflower Field, Moon Garden) × 50; 12 free levels; one US$4.99
+  Lotus Pond, Sunflower Field, Moon Garden) × 50; 12 free levels; one US$1.99
   non-consumable unlock (`com.benjaminmogensen.bloomdew.unlockall`); Daily Bloom
   is one free offline level per local day from a bundled 365-day pack, unlocked
   after the first level; no ads, lives, timers, consumables, accounts, tracking or
@@ -104,5 +104,5 @@ git add -A && git commit -m "doc: update support page" && git push
   Store listing will be linked here when it goes live." The swap is prepared in
   comments in `index.html` (`YOUR_APP_STORE_ID` in the `apple-itunes-app` meta
   tag and store link). Do it only when the listing is approved, the price reads
-  US$4.99 and the listing screenshots show the build described here.
+  US$1.99 and the listing screenshots show the build described here.
 - **Screenshots** — add at G5 from the shipping build (see Assets).
